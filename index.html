@@ -68,6 +68,21 @@
 									<div class="row"> 
 
 										<div class="col-8 col-12-medium project">
+											<a href="images/berlin-green-monitor-map.png" class="image fit"><img src="images/berlin-green-monitor-map.png" alt="Web map of Berlin's 12 districts coloured by summer NDVI 2025"></a>
+											<h3>Berlin Green Monitor: How Green Is Each District?</h3>
+											<p>An automated pipeline that measures vegetation (NDVI) in Berlin's 12 districts from free Sentinel-2 satellite data. One command searches the archive, removes clouds, computes NDVI per district and stores the results in a database. The interactive map shows the result: a dense, less green centre and green, forested districts at the edges.</p>
+											<p class="meta"><a href="https://gomesgogit.github.io/berlin-green-monitor/">Open the live map</a> · <a href="https://github.com/gomesgogit/berlin-green-monitor">Code on GitHub</a><br>
+											Data: Copernicus Sentinel-2, Geoportal Berlin · Tools: Python, xarray, GeoPandas, DuckDB, pytest, MapLibre GL JS</p>
+										</div>
+
+									<div class="col-4 col-12-medium project">
+										<a href="images/ndvi_time_series_2025.png" class="image fit"><img src="images/ndvi_time_series_2025.png" alt="NDVI time series per Berlin district, summer 2025"></a>
+										<h3>Summer 2025, Date by Date</h3>
+										<p>NDVI per district for every clear satellite date. Values where clouds covered too much of a district are shown in grey and left out, so the remaining values can be trusted.</p>
+										<p class="meta">9 clear dates, June to August 2025 · Cloud filter per district</p>
+									</div>
+
+										<div class="col-8 col-12-medium project">
 											<a href="images/fraction_maps_enmap.png" class="image fit"><img src="images/fraction_maps_enmap.png" alt="EnMAP fraction maps of Potsdam: impervious, vegetation, soil and water"></a>
 											<h3>How Green Is Potsdam? Land Cover Fractions from EnMAP</h3>
 											<p>How much of each 30 m pixel is vegetation, sealed surface, soil or water? Regression-based unmixing of a real EnMAP hyperspectral scene of Potsdam, trained on synthetically mixed spectra with a Random Forest and validated against a 1 m aerial reference. After a band quality check, 185 of 224 bands were kept. Vegetation and sealed surfaces are mapped with a mean error of about 15 percentage points, water with 4.</p>
