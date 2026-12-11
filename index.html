@@ -68,11 +68,11 @@
 									<div class="row"> 
 
 										<div class="col-8 col-12-medium project">
-											<a href="images/berlin-green-monitor-map.png" class="image fit"><img src="images/berlin-green-monitor-map.png" alt="Web map of Berlin's 12 districts coloured by summer NDVI 2025"></a>
-											<h3>Berlin Green Monitor: How Green Is Each District?</h3>
-											<p>An automated pipeline that measures vegetation (NDVI) in Berlin's 12 districts from free Sentinel-2 satellite data. One command searches the archive, removes clouds, computes NDVI per district and stores the results in a database. The interactive map shows the result: a dense, less green centre and green, forested districts at the edges.</p>
+											<a href="images/heat_3D.png" class="image fit"><img src="images/heat_3D.png" alt="3D web map of Berlin's 12 districts coloured by relative surface temperature, with buildings"></a>
+											<h3>Berlin Green &amp; Heat Monitor: Are Greener Districts Cooler?</h3>
+											<p>A self-updating pipeline that measures vegetation (NDVI, Sentinel-2) and land surface temperature (Landsat) in Berlin's 12 districts, together with street trees from the city's tree register. Because the weather changes from day to day, temperature is shown relative to the median district on the same day. The result: greener districts are cooler. Forested districts were up to 3.6 °C cooler, the dense centre up to 1.3 °C warmer. The interactive map shows green, heat and 3D buildings, with a time slider over all clear dates. A GitHub Actions workflow tests the code and updates the data every week in summer.</p>
 											<p class="meta"><a href="https://gomesgogit.github.io/berlin-green-monitor/">Open the live map</a> · <a href="https://github.com/gomesgogit/berlin-green-monitor">Code on GitHub</a><br>
-											Data: Copernicus Sentinel-2, Geoportal Berlin · Tools: Python, xarray, GeoPandas, DuckDB, pytest, MapLibre GL JS</p>
+											Data: Copernicus Sentinel-2, Landsat (USGS), Geoportal Berlin · Tools: Python, xarray, GeoPandas, DuckDB (SQL), pytest, GitHub Actions, MapLibre GL JS</p>
 										</div>
 
 									<div class="col-4 col-12-medium project">
